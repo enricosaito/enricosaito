@@ -5,5 +5,5 @@ In the last four years I have worked with these technologies professionally: Jav
 contact me at: enrico@silvagym.com.br
 
 ## Live Projects
-- ✨ **[Brawlchemist](https://www.brawlchemist.com)** – Data-intensive analytics platform processing millions of Brawlhalla player records
-- 🌌 **[PRISMA](https://www.prismaconcept.com.br)** - Personal newsletter about tech, art, design & philosophy
+- ✨ **[Brawlchemist](https://www.brawlchemist.com)** – Data-intensive analytics platform processing 1M+ Brawlhalla player records
+- 🌌 **[PRISMA](https://www.prismaconcept.com.br)** - Newsletter about tech, art, design & philosophy
