@@ -8,4 +8,4 @@ contact me at: enrico@silvagym.com.br
 
 ## Live Projects
 - **[Brawlchemist](https://www.brawlchemist.com)** – Data-intensive analytics platform processing 1M+ Brawlhalla player records
-- **[Newsletter](https://enrico.work)** - My personal newsletter about tech, art, design & philosophy
+- **[Newsletter](https://enrico.work)** - My personal newsletter about tech, art & philosophy
